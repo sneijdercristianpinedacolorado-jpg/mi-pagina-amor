@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    text-align: center;
+    background: url('corazones_fondo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.6);
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 800px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #ff4081;
+    text-shadow: 2px 2px 8px #000;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff4081; }
+    to { text-shadow: 0 0 30px #ff80ab; }
+}
+
+.frase, .frase2, .extra {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.imagenes img {
+    width: 200px;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Corazones animados */
+.heart {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background: url('https://cdn-icons-png.flaticon.com/512/833/833472.png') no-repeat center;
+    background-size: cover;
+    top: -10px;
+    animation: fall linear;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+

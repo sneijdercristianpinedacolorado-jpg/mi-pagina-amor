@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página para mi Polola ❤️</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cuando me extrañes, ven aquí ❤️</h1>
+        <p class="frase">
+            Oye coja, sí tú... deja de andar saltando con un pie 🤭<br>
+            Aquí estoy para recordarte que aunque estés lesionada, sigues siendo mi persona favorita.  
+        </p>
+
+        <p class="frase2">
+            Prometo darte **mimos infinitos**, abrazos de oso 🐻 y besos que curan hasta huesos fracturados 💋  
+            Así que no llores, que tu novio bully pero tierno te ama un montón ❤️
+        </p>
+
+        <div class="imagenes">
+            <img src="foto1.jpg" alt="Foto 1">
+            <img src="foto2.jpg" alt="Foto 2">
+            <img src="foto_extra.jpg" alt="Foto extra">
+        </div>
+
+        <p class="extra">
+            P.D.: Si sonríes viendo esto, te debo 10 besos más 😉  
+        </p>
+    </div>
+
+    <!-- Música de fondo -->
+    <audio autoplay loop>
+        <source src="musica.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <!-- Corazones animados -->
+    <div class="hearts"></div>
+    <script>
+        const heartsContainer = document.querySelector('.hearts');
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            heartsContainer.appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
